@@ -1,0 +1,1 @@
+All rights reserved. Intellectual Property of Daniel R. Fox.
