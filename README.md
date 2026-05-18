@@ -1,4 +1,12 @@
-The PropTech market is fundamentally broken. Mass-market platforms are built by pure software developers who understand idealized code but have zero visibility into physical project delays, hidden subcontractor exclusions, or downstream capital destruction. They build for collaboration. I build for control.
+# Domain Architect & Fractional CTO for Real Estate Risk Systems
+
+Most PropTech platforms are built for collaboration. I build for control, auditability, and capital protection.
+
+I am a real estate executive and developer with 27+ years of experience across land acquisition, entitlement strategy, market analytics, geospatial mapping, vendor leveling, operational modeling, and production-facing execution.
+
+My work combines institutional real estate judgment with serverless software architecture: Python, AWS, React, Vite, DynamoDB, S3, Lambda, API Gateway, and GIS automation.
+
+I build tools that expose risk before it becomes capital loss.
 
 I am an executive developer with 27 years of hands-on experience in expansion-facing strategic planning, land acquisition analysis, analytics, data mapping, entitlements, and vertical production operations across major high-stakes markets—including Silicon Valley and the greater Bay Area, the Southern California tech and logistics corridors (LA, San Diego, Riverside), Denver, Raleigh, and the Texas growth triangle (Austin-San Antonio). 
 

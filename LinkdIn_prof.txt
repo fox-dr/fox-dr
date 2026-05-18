@@ -1,0 +1,19 @@
+Most PropTech tools are built for collaboration.
+
+That is useful, but it is not enough.
+
+In real estate development, the real losses often come from places software teams do not see clearly: entitlement friction, vendor exclusions, scope gaps, title and mapping errors, municipal delays, bad bid leveling, stale market assumptions, and cash-flow drift.
+
+That is the gap I build into.
+
+After 27+ years in real estate strategy, land acquisition, analytics, mapping, entitlements, and production operations, I now build serverless AWS/Python systems that turn institutional knowledge into executable risk controls.
+
+Recent systems include market intelligence engines, GIS ingestion pipelines, KML and GeoJSON mapping, standardized bid-form generation, RFP extraction tools, operational forecasting, and SOV mapping tied to real physical asset quantities.
+
+The goal is not another dashboard.
+
+The goal is software that protects capital.
+
+Live demo: https://theghosthammer.netlify.app/
+
+Technical notes and project profile: https://github.com/fox-dr
