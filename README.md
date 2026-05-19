@@ -24,7 +24,10 @@ By leveraging next-generation AI agent execution stacks, I bypass the heavy over
 The Role I Play:
 I act as a Fractional CTO, Board Advisor, and Strategic Consultant for institutional real estate funds, land developers, and early-stage PropTech startups. I ensure your tech stack is not just a digital filing cabinet, but an ironclad capital protection engine.
 
-Let’s connect if you are looking to bridge the execution gap between real estate risk and software architecture.
+Let’s connect if you are looking to bridge tcdhe execution gap between real estate risk and software architecture.
 
 Mapping and automated date retrieval demo:
-https://theghosthammer.netlify.app/
+<a href="https://theghosthammer.netlify.app/" target="_blank" rel="noopener noreferrer">https://theghosthammer.netlify.app/</a>
+
+Automated current market movers positioning demo:
+<a href="https://fox-index.netlify.app/briefings/monthly/latest/" target="_blank" rel="noopener noreferrer">https://fox-index.netlify.app/briefings/monthly/latest/</a>
